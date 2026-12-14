@@ -12,6 +12,12 @@ I shape digital products by connecting user needs, business goals, and product o
 - Interfaces for mobile apps and responsive websites
 - Prototyping, usability validation, and design systems
 
+### Web Design and Front-End
+
+- Landing pages and websites for different industries
+- Designed and built in HTML, CSS and JavaScript
+- Responsive layouts, interaction states and accessible markup
+
 ### Product Design
 
 - Product discovery and problem framing
@@ -20,11 +26,25 @@ I shape digital products by connecting user needs, business goals, and product o
 
 ## Tools
 
-Figma · Framer · Notion
+Figma · Framer · Notion · HTML · CSS · JavaScript
 
 ## AI & Development Tools
 
 Claude · OpenAI Codex · Google Antigravity
+
+## Landing page concepts
+
+Self-initiated web design concepts for invented brands, each built in HTML, CSS and JavaScript. Brands, people, prices and figures are fictional. Photographs are AI-generated unless a repository says otherwise, and each README lists the tools used.
+
+- [Tilaora House](https://github.com/ahasanulkarimkhan-uiux/tilaora-house): boutique stay website
+- [Oakbill](https://github.com/ahasanulkarimkhan-uiux/oakbill-invoicing-landing): invoicing for freelancers
+- [Loadlane](https://github.com/ahasanulkarimkhan-uiux/loadlane-cargo-bike-landing): electric cargo bike
+- [Atria Commercial](https://github.com/ahasanulkarimkhan-uiux/atria-commercial-landing): commercial property agency
+- [MoveKori](https://github.com/ahasanulkarimkhan-uiux/movekori-shifting-landing): home and office shifting
+- [Inchwell](https://github.com/ahasanulkarimkhan-uiux/inchwell-interior-website): interior design and joinery
+- [LastRepair](https://github.com/ahasanulkarimkhan-uiux/lastrepair-landing): repair or replace decision tool
+- [Orrin Dental](https://github.com/ahasanulkarimkhan-uiux/orrin-dental-landing): dental clinic
+- [Nightdesk](https://github.com/ahasanulkarimkhan-uiux/nightdesk-agency-landing): back-office agency
 
 ## Featured design projects
 
