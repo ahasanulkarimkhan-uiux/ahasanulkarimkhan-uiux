@@ -2,7 +2,7 @@
 
 **UX/UI & Product Designer**
 
-I shape digital products by connecting user needs, business goals, and product outcomes—from discovery and UX flows to interface design, prototyping, and validation.
+I shape digital products by connecting user needs, business goals, and product outcomes, from discovery and UX flows to interface design, prototyping, and validation. I also design and build landing pages and websites in HTML, CSS, and JavaScript.
 
 ## Focus
 
