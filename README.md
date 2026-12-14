@@ -36,15 +36,15 @@ Claude · OpenAI Codex · Google Antigravity
 
 Self-initiated web design concepts for invented brands, each built in HTML, CSS and JavaScript. Brands, people, prices and figures are fictional. Photographs are AI-generated unless a repository says otherwise, and each README lists the tools used.
 
-- [Tilaora House](https://github.com/ahasanulkarimkhan-uiux/tilaora-house): boutique stay website
-- [Oakbill](https://github.com/ahasanulkarimkhan-uiux/oakbill-invoicing-landing): invoicing for freelancers
-- [Loadlane](https://github.com/ahasanulkarimkhan-uiux/loadlane-cargo-bike-landing): electric cargo bike
-- [Atria Commercial](https://github.com/ahasanulkarimkhan-uiux/atria-commercial-landing): commercial property agency
-- [MoveKori](https://github.com/ahasanulkarimkhan-uiux/movekori-shifting-landing): home and office shifting
-- [Inchwell](https://github.com/ahasanulkarimkhan-uiux/inchwell-interior-website): interior design and joinery
-- [LastRepair](https://github.com/ahasanulkarimkhan-uiux/lastrepair-landing): repair or replace decision tool
-- [Orrin Dental](https://github.com/ahasanulkarimkhan-uiux/orrin-dental-landing): dental clinic
-- [Nightdesk](https://github.com/ahasanulkarimkhan-uiux/nightdesk-agency-landing): back-office agency
+- Tilaora House: boutique stay website ([live page](https://ahasanulkarimkhan-uiux.github.io/tilaora-house/), [code](https://github.com/ahasanulkarimkhan-uiux/tilaora-house))
+- Oakbill: invoicing for freelancers ([live page](https://ahasanulkarimkhan-uiux.github.io/oakbill-invoicing-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/oakbill-invoicing-landing))
+- Loadlane: electric cargo bike ([live page](https://ahasanulkarimkhan-uiux.github.io/loadlane-cargo-bike-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/loadlane-cargo-bike-landing))
+- Atria Commercial: commercial property agency ([live page](https://ahasanulkarimkhan-uiux.github.io/atria-commercial-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/atria-commercial-landing))
+- MoveKori: home and office shifting ([live page](https://ahasanulkarimkhan-uiux.github.io/movekori-shifting-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/movekori-shifting-landing))
+- Inchwell: interior design and joinery ([live page](https://ahasanulkarimkhan-uiux.github.io/inchwell-interior-website/), [code](https://github.com/ahasanulkarimkhan-uiux/inchwell-interior-website))
+- LastRepair: repair or replace decision tool ([live page](https://ahasanulkarimkhan-uiux.github.io/lastrepair-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/lastrepair-landing))
+- Orrin Dental: dental clinic ([live page](https://ahasanulkarimkhan-uiux.github.io/orrin-dental-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/orrin-dental-landing))
+- Nightdesk: back-office agency ([live page](https://ahasanulkarimkhan-uiux.github.io/nightdesk-agency-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/nightdesk-agency-landing))
 
 ## Featured design projects
 
