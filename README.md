@@ -36,6 +36,14 @@ Claude · OpenAI Codex · Google Antigravity
 
 Landing pages are self-initiated concepts for invented brands, designed and built in HTML, CSS and JavaScript. Brands, people, prices and figures are fictional, and each repository states how its images were made.
 
+### Aastha | Family Care App UX Case Study
+
+[![Aastha cover: a shared care app for a parent's medicines, with the Home screen on an Android phone](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/aastha-product-design/main/assets/aastha-cover.jpg)](https://ahasanulkarimkhan-uiux.github.io/aastha-product-design/)
+
+A self-initiated Android-first app concept that helps a family in urban Bangladesh keep a parent's medicines on time. The patient answers a large reminder with Taken or Later, the caregiver sees what was taken and what is late, and the family is told at 30 and 45 minutes when nobody answers. 406 screens in English and Bengali, with research, pricing, MVP scope and a Figma design system across 40 boards.
+
+[Open the live HTML case study](https://ahasanulkarimkhan-uiux.github.io/aastha-product-design/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/aastha-product-design) · [Read the Behance case study](https://www.behance.net/gallery/257966521/Aastha-Family-Care-App-UX-Case-Study)
+
 ### Hospital Appointment System | Mobile App UX Case Study
 
 [![Original Hospital Appointment System three-screen mockup](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/hospital-appointment-system/main/hospital-appointment-system-ux-mockup.png)](https://ahasanulkarimkhan-uiux.github.io/hospital-appointment-system/)
