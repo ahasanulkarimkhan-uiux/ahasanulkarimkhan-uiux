@@ -76,14 +76,6 @@ A self-initiated landing page for a fictional commercial property agency in Dhak
 
 [Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/atria-commercial-landing/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/atria-commercial-landing) · [Read the Behance case study](https://www.behance.net/gallery/259280389/Atria-Commercial-Property-Landing-Page-Concept)
 
-### Loadlane | Cargo Bike Landing Page
-
-[![Loadlane electric cargo bike landing page](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/loadlane-cargo-bike-landing.jpg)](https://ahasanulkarimkhan-uiux.github.io/loadlane-cargo-bike-landing/)
-
-A self-initiated landing page for an invented electric cargo bike for bakeries, florists and grocers, with a box-fit tool and a bike versus van comparison. The brand, specifications and prices are fictional; photos are AI-generated.
-
-[Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/loadlane-cargo-bike-landing/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/loadlane-cargo-bike-landing) · [Read the Behance case study](https://www.behance.net/gallery/259345833/Loadlane-Landing-Page-Concept-for-a-Cargo-Bike)
-
 ### Oakbill | Invoicing Landing Page
 
 [![Oakbill invoicing landing page with a sample invoice](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/oakbill-invoicing-landing.jpg)](https://ahasanulkarimkhan-uiux.github.io/oakbill-invoicing-landing/)
