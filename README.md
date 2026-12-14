@@ -32,21 +32,9 @@ Figma · Framer · Notion · HTML · CSS · JavaScript
 
 Claude · OpenAI Codex · Google Antigravity
 
-## Landing page concepts
-
-Self-initiated web design concepts for invented brands, each built in HTML, CSS and JavaScript. Brands, people, prices and figures are fictional. Photographs are AI-generated unless a repository says otherwise, and each README lists the tools used.
-
-- Tilaora House: boutique stay website ([live page](https://ahasanulkarimkhan-uiux.github.io/tilaora-house/), [code](https://github.com/ahasanulkarimkhan-uiux/tilaora-house))
-- Oakbill: invoicing for freelancers ([live page](https://ahasanulkarimkhan-uiux.github.io/oakbill-invoicing-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/oakbill-invoicing-landing))
-- Loadlane: electric cargo bike ([live page](https://ahasanulkarimkhan-uiux.github.io/loadlane-cargo-bike-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/loadlane-cargo-bike-landing))
-- Atria Commercial: commercial property agency ([live page](https://ahasanulkarimkhan-uiux.github.io/atria-commercial-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/atria-commercial-landing))
-- MoveKori: home and office shifting ([live page](https://ahasanulkarimkhan-uiux.github.io/movekori-shifting-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/movekori-shifting-landing))
-- Inchwell: interior design and joinery ([live page](https://ahasanulkarimkhan-uiux.github.io/inchwell-interior-website/), [code](https://github.com/ahasanulkarimkhan-uiux/inchwell-interior-website))
-- LastRepair: repair or replace decision tool ([live page](https://ahasanulkarimkhan-uiux.github.io/lastrepair-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/lastrepair-landing))
-- Orrin Dental: dental clinic ([live page](https://ahasanulkarimkhan-uiux.github.io/orrin-dental-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/orrin-dental-landing))
-- Nightdesk: back-office agency ([live page](https://ahasanulkarimkhan-uiux.github.io/nightdesk-agency-landing/), [code](https://github.com/ahasanulkarimkhan-uiux/nightdesk-agency-landing))
-
 ## Featured design projects
+
+Landing pages are self-initiated concepts for invented brands, designed and built in HTML, CSS and JavaScript. Brands, people, prices and figures are fictional, and each repository states how its images were made.
 
 ### Hospital Appointment System | Mobile App UX Case Study
 
@@ -64,37 +52,69 @@ A self-initiated responsive hospitality website concept for Sreemangal. The firs
 
 [Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/tilaora-house/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/tilaora-house) · [Read the Behance case study](https://www.behance.net/gallery/258553487/Tilaora-House-Boutique-Stay-Website-Design)
 
-### Cravo | Responsive Food Discovery Website
+### Inchwell | Interior Design and Joinery Website
 
-[![Cravo address-entry concept across desktop, tablet and mobile](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/cravo-design/main/assets/cravo-cover.png)](https://github.com/ahasanulkarimkhan-uiux/cravo-design)
+[![Inchwell website, one company line over four homes](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/inchwell-interior-website.jpg)](https://ahasanulkarimkhan-uiux.github.io/inchwell-interior-website/)
 
-A self-initiated Figma concept exploring delivery-address entry and food browsing across desktop, tablet and mobile. The repository documents my design contributions, responsive decisions and selected presentation previews.
+A self-initiated website concept for an invented New York interior design and joinery company. One company line stays on screen while four homes arrive behind it, and floor plans drawn to one scale show the size of a job before the price. The company, projects and prices are fictional; photographs are AI-generated.
 
-[Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/cravo-design) · [Read the Behance case study](https://www.behance.net/gallery/256962485/Cravo-Responsive-Food-Discovery-Website-UXUI-Concept)
+[Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/inchwell-interior-website/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/inchwell-interior-website) · [Read the Behance case study](https://www.behance.net/gallery/259530727/Inchwell-Interior-Design-Joinery-Website)
 
-### CodeKids | Kids' Coding School Landing Page Concept
+### Nightdesk | Back-Office Agency Landing Page
 
-[![CodeKids: course discovery and trial requests, a self-initiated Figma concept](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/codekids-design/main/assets/codekids-cover.png)](https://github.com/ahasanulkarimkhan-uiux/codekids-design)
+[![Nightdesk back-office agency landing page](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/nightdesk-agency-landing.jpg)](https://ahasanulkarimkhan-uiux.github.io/nightdesk-agency-landing/)
 
-A self-initiated Figma desktop landing-page concept exploring how parents compare coding courses and request a trial. The repository documents my design contribution, course-comparison decisions and callback wording, with selected photo-free presentation panels.
+A self-initiated landing page for an invented back-office and engineering agency in Metro Manila that works the night shift for clients in the United States. The agency, people and figures are fictional; photographs are AI-generated.
 
-[Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/codekids-design) · [Read the Behance case study](https://www.behance.net/gallery/257050573/CodeKids-Kids-Coding-School-Landing-Page-Concept)
+[Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/nightdesk-agency-landing/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/nightdesk-agency-landing) · [Read the Behance case study](https://www.behance.net/gallery/259818877/Nightdesk-Back-Office-Agency-Landing-Page)
 
-### VÉLORA | Editorial Fashion Storefront Concept
+### Atria Commercial | Property Landing Page
 
-[![VÉLORA: photo-free cover for a self-initiated editorial storefront concept](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/velora-design/main/assets/velora-cover.png)](https://github.com/ahasanulkarimkhan-uiux/velora-design)
+[![Atria Commercial landing page with a lease, buy and sell search](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/atria-commercial-landing.jpg)](https://ahasanulkarimkhan-uiux.github.io/atria-commercial-landing/)
 
-A self-initiated Figma desktop fashion storefront concept exploring collection browsing and garment comparison. The repository documents my design contribution, reserved price-slot decision and browsing routes, with a photo-free cover, story panel and layout diagram.
+A self-initiated landing page for a fictional commercial property agency in Dhaka, showing size, floor, parking and price before a visit. The agency and listings are illustrative; photography is AI-generated.
 
-[Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/velora-design) · [Read the Behance case study](https://www.behance.net/gallery/256963517/VELORA-Editorial-Fashion-Storefront-Concept)
+[Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/atria-commercial-landing/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/atria-commercial-landing) · [Read the Behance case study](https://www.behance.net/gallery/259280389/Atria-Commercial-Property-Landing-Page-Concept)
 
-### Aastha | Family Care App UX Case Study
+### Loadlane | Cargo Bike Landing Page
 
-[![Aastha family care case-study cover with a dashboard presentation mockup](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/aastha-product-design/main/assets/aastha-cover.jpg)](https://github.com/ahasanulkarimkhan-uiux/aastha-product-design)
+[![Loadlane electric cargo bike landing page](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/loadlane-cargo-bike-landing.jpg)](https://ahasanulkarimkhan-uiux.github.io/loadlane-cargo-bike-landing/)
 
-An Android-first product design case study for family care coordination in Bangladesh. The repository connects research synthesis to bilingual patient and caregiver journeys, health-record retrieval, medicine schedules and consent-based sharing, with selected presentation panels and clear validation limits.
+A self-initiated landing page for an invented electric cargo bike for bakeries, florists and grocers, with a box-fit tool and a bike versus van comparison. The brand, specifications and prices are fictional; photos are AI-generated.
 
-[Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/aastha-product-design) · [Read the Behance case study](https://www.behance.net/gallery/257966521/Aastha-Family-Care-App-UX-Case-Study)
+[Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/loadlane-cargo-bike-landing/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/loadlane-cargo-bike-landing) · [Read the Behance case study](https://www.behance.net/gallery/259345833/Loadlane-Landing-Page-Concept-for-a-Cargo-Bike)
+
+### Oakbill | Invoicing Landing Page
+
+[![Oakbill invoicing landing page with a sample invoice](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/oakbill-invoicing-landing.jpg)](https://ahasanulkarimkhan-uiux.github.io/oakbill-invoicing-landing/)
+
+A self-initiated home page for an invented invoicing service for freelancers who bill clients abroad. A visitor builds a sample invoice on the first screen. The brand, prices and people are fictional; photos are AI-generated.
+
+[Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/oakbill-invoicing-landing/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/oakbill-invoicing-landing) · [Read the Behance case study](https://www.behance.net/gallery/259338911/Oakbill-Landing-Page-Concept-for-Freelancer-Invoicing)
+
+### MoveKori | Home and Office Shifting Landing Page
+
+[![MoveKori home shifting landing page with an estimate](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/movekori-shifting-landing.jpg)](https://ahasanulkarimkhan-uiux.github.io/movekori-shifting-landing/)
+
+A self-initiated landing page for a fictional home and office shifting service in Dhaka that shows the cost and what is included before moving day. The brand and pricing are fictional samples; photography is AI-generated.
+
+[Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/movekori-shifting-landing/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/movekori-shifting-landing) · [Read the Behance case study](https://www.behance.net/gallery/259398533/movekori-Home-Office-Shifting-Landing-Page)
+
+### LastRepair | Repair or Replace Landing Page
+
+[![LastRepair repair or replace decision tool landing page](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/lastrepair-landing.jpg)](https://ahasanulkarimkhan-uiux.github.io/lastrepair-landing/)
+
+A self-initiated landing page for a tool that helps a business decide whether to repair or replace a freezer, air conditioner or generator, with no sign-up. The brand and figures are illustrative; photos are AI-generated.
+
+[Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/lastrepair-landing/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/lastrepair-landing) · [Read the Behance case study](https://www.behance.net/gallery/259569133/LastRepair-Repair-or-Replace-Landing-Page)
+
+### Orrin Dental | Clinic Landing Page
+
+[![Orrin Dental clinic landing page](https://raw.githubusercontent.com/ahasanulkarimkhan-uiux/ahasanulkarimkhan-uiux/main/assets/covers/orrin-dental-landing.jpg)](https://ahasanulkarimkhan-uiux.github.io/orrin-dental-landing/)
+
+A self-initiated landing page for an invented dental clinic, built for a visitor who is nervous about treatment. The clinic, dentists and prices are fictional. Dentist portraits are AI-generated; other photos are from Pexels.
+
+[Open the live HTML website](https://ahasanulkarimkhan-uiux.github.io/orrin-dental-landing/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/orrin-dental-landing) · [Read the Behance case study](https://www.behance.net/gallery/259497005/Orrin-Dental-Dental-Clinic-Landing-Page-Concept)
 
 ## Portfolio
 
