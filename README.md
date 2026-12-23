@@ -18,11 +18,11 @@ An Android-first app concept that helps a family in urban Bangladesh keep a pare
 
 ### Lawseal | Legal and Tax Website UX Case Study
 
-[![Lawseal, Legal and Tax Website UX Case Study](assets/covers/lawseal-legal-website-case-study.jpg)](https://www.behance.net/gallery/259895813/Lawseal-UIUX-Case-Study-Legal-Tax-Website)
+[![Lawseal, Legal and Tax Website UX Case Study](assets/covers/lawseal-legal-website-case-study.jpg)](https://ahasanulkarimkhan-uiux.github.io/lawseal-legal-website-case-study/)
 
 A website for tax, business and legal work in Dhaka where the price comes first. The full process from problem to wireframes, and a working 15-page website.
 
-[Read the Behance case study](https://www.behance.net/gallery/259895813/Lawseal-UIUX-Case-Study-Legal-Tax-Website)
+[Open the live HTML case study](https://ahasanulkarimkhan-uiux.github.io/lawseal-legal-website-case-study/) · [Explore the design repository](https://github.com/ahasanulkarimkhan-uiux/lawseal-legal-website-case-study) · [Read the Behance case study](https://www.behance.net/gallery/259895813/Lawseal-UIUX-Case-Study-Legal-Tax-Website)
 
 ### Hospital Appointment System | Mobile App UX Case Study
 
